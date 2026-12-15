@@ -1,0 +1,11 @@
+Linhas lidas: 11
+Removidas sem título: 1
+Removidas duplicadas: 2
+Linhas finais: 8
+Sem prazo válido: 2
+
+Demandas por status:
+  Concluída: 3
+  Em andamento: 2
+  Nova: 2
+  Não informado: 1
